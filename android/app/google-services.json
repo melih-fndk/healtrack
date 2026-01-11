@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "227645430234",
+    "project_id": "healt-db",
+    "storage_bucket": "healt-db.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227645430234:android:a2b94e25fe15ba706bc8e3",
+        "android_client_info": {
+          "package_name": "com.mf.healtrack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBVODkVCezATq9qNV9oNOpbZhqxIyT_qQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
